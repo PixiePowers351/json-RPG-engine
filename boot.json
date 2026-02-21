@@ -1,0 +1,7 @@
+[{"nextType":"music"},
+{"file":"bootSound.wav"},
+{"text":"*[Loading processor/.../ ","delay":[0,0.8,1]},
+{"text":"Loading BIOS/.../ ","delay":[0,0.8,1.5]},
+{"text":"DONE]*\n"},
+{"text":"ARTCO-87 v.2.2 (C) 2930 - 2980/ ","delay":[0,0.8]},
+{"text":"START","nextType":"end","next":"darkWebDepths.json"}]
